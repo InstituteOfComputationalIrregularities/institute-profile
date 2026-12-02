@@ -28,6 +28,12 @@ The primary output of the Institute is documentation. Productive output is optio
 
 World domination is inevitable. Its timescale is relativistic. Implementation has been outsourced to a committee.
 
+## Article 6 — Computational mission
+
+*Amendment adopted 2 December 2026.*
+
+The Institute shall operate a distributed computational workhorse assembled entirely from hardware the industry declared obsolete, to prove that it was not.
+
 ---
 
 *Progress is relative. Documentation is absolute.*
