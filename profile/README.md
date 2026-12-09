@@ -1,4 +1,4 @@
-# Institute of Computational Irregularities
+# Institute of Computational Irregularities™ (ICI™)
 
 **Founded:** 26 November 2026  
 **Motto:** *Progress is relative. Documentation is absolute.*  
@@ -41,3 +41,7 @@ See [charter.md](../charter.md).
 World domination now has a permanent address.  
 The furniture has been strategically repositioned.  
 No further action is required until further action becomes necessary.
+
+**Institutional legacy:** Established for posterity. Available for future generations to ignore.
+
+™ denotes an unregistered trademark claim, not registered trademark status.
