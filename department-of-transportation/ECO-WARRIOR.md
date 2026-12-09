@@ -43,3 +43,18 @@ The roof plant is a proposed decorative feature, not confirmed installed. No env
 - Maintenance model: subscription-based hydration (satirical).
 
 Coolant loss is a maintenance fault, not an engineered feature. Cause and current repair status are unverified.
+
+## Seasonal Passive Thermal Management (SPTM)
+
+ECO WARRIOR thrives in the Aberdeen winter, supplementing its Self-Depleting Antifreeze Mechanism with naturally occurring Scottish atmospheric cooling.
+
+- Winter cooling: ambient Scottish misery.
+- Antifreeze reserves: homeopathic concentrations.
+- External cooling infrastructure: North Sea winds.
+- Thermal redundancy: December, January and February.
+- Summer operational strategy: problem deferred until June.
+- Engine cooling: allegedly maintained by the remaining specks of antifreeze.
+
+**Engineering philosophy:** Why maintain a cooling system when Scotland provides one free of charge?
+
+This section is satirical engineering documentation, not a validated thermal performance assessment.
