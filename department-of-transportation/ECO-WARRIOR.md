@@ -34,3 +34,12 @@ Rescue obsolete hardware from premature disposal and deliver it to the Institute
 *Powered by fossil fuels. Inspired by nature.*
 
 The roof plant is a proposed decorative feature, not confirmed installed. No environmental performance claims are independently verified.
+
+## Self-Depleting Antifreeze Mechanism (SDAM)
+
+- Autonomous coolant depletion (reported).
+- Manual replenishment protocol.
+- Coolant destination: under investigation.
+- Maintenance model: subscription-based hydration (satirical).
+
+Coolant loss is a maintenance fault, not an engineered feature. Cause and current repair status are unverified.
