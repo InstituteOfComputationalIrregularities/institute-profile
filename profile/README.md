@@ -25,6 +25,10 @@ An interdisciplinary research institution dedicated to the study of infinite ada
 - Case Zero hypothesis
 - Dual-subscription funding models
 
+## Flagship research programme
+
+[Computational Sustainability and Architectural Longevity (CSAL)](../research/CSAL.md) — Empirical research into hardware longevity, heterogeneous distributed computing, numerical reproducibility and energy efficiency.
+
 ## Repositories
 
 - [skynet](https://github.com/csesardic/skynet) — Strategic planning and world domination
